@@ -15,7 +15,7 @@ if edad &gt; 17:
 else:
     print("Eres menor de edad")
 for i in range(3):
-    print("¡Programar mola!")</code></pre>
+    print("Me gusta programar")</code></pre>
 <p><strong>Tres novedades del texto:</strong></p><ul><li>Hay que teclear exactamente: Python distingue mayúsculas y minúsculas (<code>print</code> ≠ <code>Print</code>).</li><li>La <strong>sangría</strong> (espacios al inicio) indica qué instrucciones pertenecen al <code>if</code> o al <code>for</code>.</li><li>Los <strong>dos puntos</strong> <code>:</code> cierran las líneas <code>if</code>, <code>else</code>, <code>for</code>…</li><li>Un <strong>comentario</strong> empieza por <code>#</code> y Python lo ignora.</li></ul>
 <div class="card tip"><strong>Leer un error en 3 pasos:</strong> 1) lee la <em>última línea</em> (tipo de error); 2) mira el <em>número de línea</em>; 3) busca ahí la errata. Editor: <a href="https://www.online-python.com/" target="_blank">online-python.com</a>.</div><h2>🔍 Ejemplos</h2><h3>Hola, mundo</h3><pre><code class="language-python"># Mi primer programa
 print("¡Hola, mundo!")</code></pre><pre class="out"><code>¡Hola, mundo!</code></pre><h3>SyntaxError: comilla sin cerrar</h3><pre><code class="language-python">print("Hola)</code></pre><pre class="out"><code>SyntaxError: unterminated string literal (detected at line 1)</code></pre><h3>NameError: mayúscula</h3><pre><code class="language-python">Print("Hola")</code></pre><pre class="out"><code>NameError: name 'Print' is not defined</code></pre><h3>IndentationError: falta sangría</h3><pre><code class="language-python">if 3 &gt; 2:
